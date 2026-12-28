@@ -17,7 +17,7 @@ const CONFIG = {
   telegramText: "Chat with me on Telegram",
   telegramLink: "https://t.me/+-lGLOVfZ0940OGJk",
 
-  fanvueText: "Exclusive content on Fanvue",
+  fanvueText: "Mommy Milker",
   fanvueLink: "https://www.fanvue.com/kimahyeon",
 
   // Age question shown before Fanvue
