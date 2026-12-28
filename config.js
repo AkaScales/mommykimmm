@@ -8,7 +8,7 @@ const CONFIG = {
   status: "Available now",            // Put "" to hide
   aiLabel: "",                        // If the model is AI-generated, write "AI-generated model"
 
-  profilePicture: "images/profile.svg", // Round profile picture
+  profilePicture: "https://i.postimg.cc/Px4TGskc/Reference-image-Red-light.jpg", // Round profile picture
   coverPhoto: "images/cover.svg",       // Big top photo
   backgroundPhoto: "images/background.svg", // Blurred photo behind the page
   backgroundBlur: 95,                       // 0 = sharp, higher = blurrier
