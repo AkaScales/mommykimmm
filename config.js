@@ -15,10 +15,10 @@ const CONFIG = {
   gallery: [],                          // Optional, e.g. ["images/1.jpg", "images/2.jpg"]
 
   telegramText: "Chat with me on Telegram",
-  telegramLink: "https://t.me/YOUR_USERNAME",
+  telegramLink: "https://t.me/+-lGLOVfZ0940OGJk",
 
   fanvueText: "Exclusive content on Fanvue",
-  fanvueLink: "https://www.fanvue.com/YOUR_USERNAME",
+  fanvueLink: "https://www.fanvue.com/kimahyeon",
 
   // Age question shown before Fanvue
   ageQuestion: "Are you 18 years old or older?",
