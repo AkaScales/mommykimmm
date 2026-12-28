@@ -9,7 +9,7 @@ const CONFIG = {
   aiLabel: "",                        // If the model is AI-generated, write "AI-generated model"
 
   profilePicture: "https://i.postimg.cc/Px4TGskc/Reference-image-Red-light.jpg", // Round profile picture
-  coverPhoto: "images/cover.svg",       // Big top photo
+  coverPhoto: "https://i.postimg.cc/3NNMPk19/yess.png",       // Big top photo
   backgroundPhoto: "images/background.svg", // Blurred photo behind the page
   backgroundBlur: 95,                       // 0 = sharp, higher = blurrier
   gallery: [],                          // Optional, e.g. ["images/1.jpg", "images/2.jpg"]
