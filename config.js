@@ -10,7 +10,7 @@ const CONFIG = {
 
   profilePicture: "https://i.postimg.cc/Px4TGskc/Reference-image-Red-light.jpg", // Round profile picture
   coverPhoto: "https://i.postimg.cc/3NNMPk19/yess.png",       // Big top photo
-  backgroundPhoto: "https://i.postimg.cc/bYB4ZNL0/Kim-yes.png", // Blurred photo behind the page
+  backgroundPhoto: "https://i.postimg.cc/3NNMPk19/yess.png", // Blurred photo behind the page
   backgroundBlur: 80,                       // 0 = sharp, higher = blurrier
   gallery: [],                          // Optional, e.g. ["images/1.jpg", "images/2.jpg"]
 
