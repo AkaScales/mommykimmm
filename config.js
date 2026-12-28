@@ -1,0 +1,29 @@
+// ============================================
+//  EDIT ONLY THIS FILE to change your page
+//  Keep the quotes "" and commas , in place
+// ============================================
+const CONFIG = {
+  name: "Kim Ahyeon",                 // Model name
+  bio: "My private page",             // Short text under the name
+  status: "Available now",            // Put "" to hide
+  aiLabel: "",                        // If the model is AI-generated, write "AI-generated model"
+
+  profilePicture: "images/profile.svg", // Round profile picture
+  coverPhoto: "images/cover.svg",       // Big top photo
+  backgroundPhoto: "images/background.svg", // Blurred photo behind the page
+  backgroundBlur: 95,                       // 0 = sharp, higher = blurrier
+  gallery: [],                          // Optional, e.g. ["images/1.jpg", "images/2.jpg"]
+
+  telegramText: "Chat with me on Telegram",
+  telegramLink: "https://t.me/YOUR_USERNAME",
+
+  fanvueText: "Exclusive content on Fanvue",
+  fanvueLink: "https://www.fanvue.com/YOUR_USERNAME",
+
+  // Age question shown before Fanvue
+  ageQuestion: "Are you 18 years old or older?",
+  yesText: "Yes, I am 18+",
+  noText: "No",
+  continueText: "Continue to Fanvue",
+  underageText: "Sorry, you must be 18 or older to view this.",
+};
